@@ -26,7 +26,7 @@ const PRODUCTS = [
     price: 40,
     hue: 355,
     featured: true,
-    image: "lip gloss.jpg",
+    image: "Lip gloss.jpg",
     description: "Glossy non-sticky lip oil with a sheer wine-rose tint and jojoba oil."
   },
   {
